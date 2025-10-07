@@ -4,8 +4,6 @@ import App from "./App.jsx";
 import "./index.css";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Tarefas from "./pages/Tarefas.jsx";
-import AddTask from "./componentes/AddTask.jsx";
-import Task from "./componentes/task.jsx";
 
 const router = createBrowserRouter([
   {
