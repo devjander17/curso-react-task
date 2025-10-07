@@ -9,7 +9,7 @@ function Tarefas() {
   const descrição = searchParams.get("descrição");
   //fuunção para retornar a pagina
   function onReturnHome() {
-    navigate(`/home`);
+    navigate(`/`);
   }
   return (
     <div className="h-screen w-screen bg-slate-500 p-6 flex justify-center">
