@@ -7,7 +7,7 @@ import Tarefas from "./pages/Tarefas.jsx";
 
 const router = createBrowserRouter([
   {
-    path: "/home",
+    path: "/",
     element: <App />,
   },
   {
