@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import AddTask from "./componentes/AddTask";
-import Task from "./componentes/task";
+import Task from "./componentes/Task";
 import Header from "./componentes/Header";
 function App() {
   const [tasks, setTasks] = useState([
